@@ -23,6 +23,14 @@
         </dependency>
     </dependencies>
 
+    <distributionManagement>
+        <repository>
+            <id>github</id>
+            <name>GitHub Packages</name>
+            <url>https://maven.pkg.github.com/Ulugbek2080/Homework</url>
+        </repository>
+    </distributionManagement>
+
     <build>
         <plugins>
             <plugin>
